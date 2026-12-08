@@ -1,3 +1,11 @@
+This looks like shit... check out https://github.com/CrimsonCosmos/mars-walk instead.
+**This repo's version:**
+<img width="588" height="343" alt="PNG image" src="https://github.com/user-attachments/assets/62a5a4b7-74b9-451a-9fd8-e0adb9a5aec9" />
+
+**5 months later, 1 prompt with claude in https://github.com/CrimsonCosmos/mars-walk:**
+<img width="906" height="527" alt="PNG image" src="https://github.com/user-attachments/assets/9de7159a-6098-4d4c-b25c-e014c01e33a4" />
+
+
 # Mars Walk (archived experiment)
 
 > **Heads up: this isn't very good, and it's archived here instead of live on the site
